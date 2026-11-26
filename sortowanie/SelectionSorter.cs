@@ -23,4 +23,14 @@ public class SelectionSorter
         }
     }
 
+    public void SortDescending()
+    {
+        for (var position = 0; position < _numbers.Length - 1; position++)
+        {
+            var maximumIndex = FindMaximumIndex(position);
+            (_numbers[position], _numbers[maximumIndex]) = (_numbers[maximumIndex], _numbers[position]);
+        }
+    }
+
+   
 }
