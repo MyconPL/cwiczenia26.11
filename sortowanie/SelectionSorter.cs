@@ -32,5 +32,14 @@ public class SelectionSorter
         }
     }
 
-   
+    public void DisplayNumbers()
+    {
+        Console.WriteLine("Tablica posortowana malejąco:");
+        foreach (var number in _numbers)
+        {
+            Console.WriteLine(number);
+        }
+    }
+
+    
 }
