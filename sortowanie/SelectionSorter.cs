@@ -41,5 +41,18 @@ public class SelectionSorter
         }
     }
 
-    
+    private int FindMaximumIndex(int startIndex)
+    {
+        var maximumIndex = startIndex;
+
+        for (var index = startIndex + 1; index < _numbers.Length; index++)
+        {
+            if (_numbers[index] > _numbers[maximumIndex])
+            {
+                maximumIndex = index;
+            }
+        }
+
+        return maximumIndex;
+    }
 }
