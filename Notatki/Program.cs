@@ -2,8 +2,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        var note1 = new Notatka("Plan na weekend","W sobotę wybrać się na wycieczkę rowerową.");
-        var note2 = new Notatka("Lista zakupów", "Kupić chleb, mleko i jabłka.");
+        var note1 = new Notatka("Plan na weekend","Trip na princok, spakowac jabole itd.");
+        var note2 = new Notatka("Lista zakupów", "Jabole, cola, energetyki.");
 
         Console.WriteLine("\nPierwsza notatka:");
         note1.Display();
